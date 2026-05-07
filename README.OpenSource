@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "ARM_NEON_2_x86_SSE",
+        "License": "BSD-Source-Code",
+        "License File": "LICENSE",
+        "Version Number": "eb8b80b28f956275e291ea04a7beb5ed8289e872",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/intel/ARM_NEON_2_x86_SSE.git@eb8b80b28f956275e291ea04a7beb5ed8289e872",
+        "Description": "第三方软件ARM_NEON_2_x86_SSE，ARM NEON到x86 SSE指令集移植库"
+    }
+]
